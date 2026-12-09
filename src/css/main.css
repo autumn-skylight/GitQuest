@@ -11,12 +11,35 @@
   --pink: #f28cc8;
   --font: "Space Grotesk", sans-serif;
   --mono: "DM Mono", monospace;
-}
+  --Chantal-Light: "chantal", sans-serif;
+  font-weight: 300;
+  font-style: normal;
 
+  --Chantal-Light-Italic: "chantal", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+
+  --Chantal-Medium: "chantal", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+
+  --Chantal-Medium-Italic: "chantal", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+
+  --Chantal-Bold: "chantal", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+
+  --Chantal-Bold-Italic: font-family: "chantal", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  font-family: "poppins", sans-serif;
 }
 
 html {
@@ -28,7 +51,7 @@ body {
   overflow-x: hidden;
   background: var(--bg);
   color: var(--text);
-  font-family: var(--font);
+
   line-height: 1.6;
 }
 
@@ -41,9 +64,6 @@ a {
 a {
   color: inherit;
   text-decoration: none;
-}
-.brand_accent {
-  color: var(--lime);
 }
 a:focus-visible,
 button:focus-visible {
@@ -79,14 +99,16 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  color: var(--text);
-  font-size: 1.25rem;
+  color: var(--lime);
+  font-family: var(--Chantal-Light);
+  font-size: 2rem;
   font-weight: 700;
   letter-spacing: -0.06em;
 }
 
 .brand-accent {
-  color: var(--lime);
+  color: var(--text);
+  font-family: var(--Chantal-Light);
 }
 
 .brand-mark {
@@ -223,7 +245,10 @@ img {
 .title-highlight {
   color: var(--lime);
 }
-
+.title-highlight_white {
+  font-family: var(--Chantal-Light);
+  color: var(--text);
+}
 .title-cursor {
   color: var(--purple);
   animation: blink 1s steps(2, start) infinite;
